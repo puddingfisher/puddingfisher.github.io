@@ -1,0 +1,236 @@
+media:
+  input: static/media
+  output: /media
+
+content:
+  - name: posts
+    label: 文章
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    view:
+      fields: [title, date]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: date
+        label: 发布日期
+        type: date
+        required: true
+      - name: lastmod
+        label: 更新日期
+        type: date
+      - name: description
+        label: 摘要
+        type: text
+      - name: cover
+        label: 封面图
+        type: image
+      - name: categories
+        label: 分类
+        type: string
+        list: true
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: weight
+        label: 排序权重
+        type: number
+      - name: home
+        label: 显示在首页
+        type: boolean
+        default: true
+      - name: aside
+        label: 显示侧栏
+        type: boolean
+        default: true
+      - name: toc
+        label: 显示目录
+        type: boolean
+        default: true
+      - name: comment
+        label: 开启评论
+        type: boolean
+        default: true
+      - name: body
+        label: 正文
+        type: rich-text
+        options:
+          preserve: [hugo-shortcodes]
+
+  - name: pages
+    label: 独立页面
+    type: group
+    items:
+      - name: home
+        label: 首页
+        type: file
+        path: content/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: about
+        label: 关于
+        type: file
+        path: content/about/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: description
+            label: 描述
+            type: text
+          - name: comment
+            label: 开启评论
+            type: boolean
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: links
+        label: 友链
+        type: file
+        path: content/links/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: equipment
+        label: 我的装备
+        type: file
+        path: content/equipment/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: message
+        label: 留言板
+        type: file
+        path: content/message/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: music
+        label: 音乐
+        type: file
+        path: content/music/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: brevity
+        label: 短文
+        type: file
+        path: content/brevity/_index.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: type
+            label: 页面类型
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+      - name: privacy
+        label: 隐私政策
+        type: file
+        path: content/privacy.md
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: body
+            label: 正文
+            type: rich-text
+            options:
+              preserve: [hugo-shortcodes]
+
+  - name: site-data
+    label: 页面数据
+    type: group
+    items:
+      - name: about-data
+        label: 关于页数据 (YAML)
+        type: file
+        path: data/about.yaml
+        format: code
+
+      - name: links-data
+        label: 友链数据 (YAML)
+        type: file
+        path: data/links.yaml
+        format: code
+
+      - name: kit-data
+        label: 装备数据 (YAML)
+        type: file
+        path: data/kit.yaml
+        format: code
+
+      - name: brevity-data
+        label: 短文数据 (YAML)
+        type: file
+        path: data/brevity.yaml
+        format: code
+
+actions:
+  - name: deploy
+    label: 部署站点
+    workflow: deploy.yml
