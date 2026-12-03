@@ -3,8 +3,19 @@ settings:
     merge: true
 
 media:
-  input: static/media
-  output: /media
+  - name: images
+    label: 站点图片
+    icon: Image01
+    input: static/img
+    output: /img
+    categories: [image]
+    rename: safe
+  - name: files
+    label: 音视频与附件
+    icon: File01
+    input: static/media
+    output: /media
+    rename: safe
 
 content:
   - name: posts
@@ -33,6 +44,8 @@ content:
       - name: cover
         label: 封面图
         type: image
+        options:
+          media: images
       - name: categories
         label: 分类
         type: string
