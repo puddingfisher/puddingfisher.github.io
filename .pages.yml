@@ -1,3 +1,7 @@
+settings:
+  content:
+    merge: true
+
 media:
   input: static/media
   output: /media
@@ -37,6 +41,26 @@ content:
         label: 标签
         type: string
         list: true
+      - name: series
+        label: 系列
+        type: string
+        list: true
+      - name: slug
+        label: URL 别名
+        type: string
+      - name: abbrlink
+        label: 短链接
+        type: string
+      - name: aliases
+        label: 旧链接跳转
+        type: string
+        list: true
+      - name: locate
+        label: 所属栏目
+        type: string
+      - name: recommend
+        label: 推荐
+        type: boolean
       - name: weight
         label: 排序权重
         type: number
