@@ -1,6 +1,6 @@
 ---
-title: 关于 Solitude
+title: 关于 隐趣星
 type: about
-description: 认识 Solitude，以及这个 Hugo 示例站存在的意义
+description: 分享趣味知识科普好玩DIY等好物~
 comment: false
 ---
