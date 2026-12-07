@@ -24,6 +24,21 @@
       <div id="nav-left"></div>
       <div id="nav-right">
         {{ range $cfg.nav.right.custom }}<div class="nav-button" id="{{ .id }}"><a class="site-page" href="{{ .url | default "javascript:void(0);" }}"{{ with .action }} data-solitude-action="{{ . }}" data-solitude-prevent="true"{{ end }} title="{{ .title | default .name }}" heotip="{{ .title | default .name }}"><i class="solitude {{ .icon }}"></i></a></div>{{ end }}
+        {{ if .IsHome }}
+        <div class="nav-button nav-admin-wrap" id="nav-admin">
+          <a class="site-page nav-admin-trigger" href="javascript:void(0);" aria-label="登录可视化后台" title="登录可视化后台" heotip="登录可视化后台" onclick="this.parentElement.classList.toggle('open');return false;">
+            <i class="solitude fas fa-user-gear"></i>
+          </a>
+          <div class="nav-admin-menu">
+            <a class="nav-admin-item" href="https://app.pagescms.org/github/puddingfisher/puddingfisher.github.io/main" target="_blank" rel="noopener noreferrer">
+              <i class="solitude fas fa-pen-to-square"></i><span>登录可视化后台</span>
+            </a>
+            <a class="nav-admin-item" href="https://app.pagescms.org/" target="_blank" rel="noopener noreferrer">
+              <i class="solitude fas fa-gauge-high"></i><span>中控台</span>
+            </a>
+          </div>
+        </div>
+        {{ end }}
         {{ if $cfg.nav.right.random }}<div class="nav-button" id="randomPost_button"><a class="site-page" href="javascript:void(0);" data-solitude-action="randomPost" data-solitude-prevent="true" aria-label="{{ i18n "randomPost" }}" title="{{ i18n "randomPost" }}" heotip="{{ i18n "randomPost" }}"><i class="solitude fas fa-dice-d6"></i></a></div>{{ end }}
         {{ if $cfg.search.enable }}<div class="nav-button" id="search-button"><a class="site-page social-icon search" href="javascript:void(0);" aria-label="{{ i18n "search" }}" title="{{ i18n "search" }}" heotip="{{ i18n "search" }}"><i class="solitude fas fa-magnifying-glass"></i></a></div>{{ end }}
         {{ if $cfg.console.enable }}<div class="nav-button" id="nav-console"><a class="console_switchbutton" href="javascript:void(0);" data-solitude-action="toggleConsole" data-solitude-prevent="true" aria-label="{{ i18n "console" }}" title="{{ i18n "console" }}" heotip="{{ i18n "console" }}"><label><i class="left"></i><i class="center"></i><i class="right"></i></label></a></div>{{ end }}
