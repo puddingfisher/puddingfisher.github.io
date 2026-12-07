@@ -1133,3 +1133,25 @@
     flex-direction: row;
   }
 }
+
+#console .button-group .console-btn-item a.admin-switch {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  color: var(--efu-fontcolor);
+  background: linear-gradient(to bottom, var(--efu-maskbg), var(--efu-maskbgdeep));
+  border: var(--style-border);
+  border-radius: 60px;
+  box-shadow: var(--efu-shadow-glass);
+  cursor: pointer;
+  font: inherit;
+  transition: 0.3s;
+  text-decoration: none;
+}
+#console .button-group .console-btn-item a.admin-switch i { font-size: 16px; }
+#console .button-group .console-btn-item a.admin-switch:hover {
+  color: var(--efu-white);
+  background: var(--efu-main);
+}
