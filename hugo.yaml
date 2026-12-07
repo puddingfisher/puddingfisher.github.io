@@ -1,6 +1,5 @@
-baseURL: https://puddingfisher.github.io/
-title: puddingfisher 的博客
-theme: solitude
+baseURL: https://cookoo.bbroot.com/
+title: puddingfisher 鐨勫崥瀹?theme: solitude
 locale: zh-CN
 defaultContentLanguage: zh-cn
 timeZone: Asia/Shanghai
@@ -23,52 +22,52 @@ permalinks:
 
 menus:
   main:
-    - name: 文库
+    - name: 鏂囧簱
       identifier: library
       weight: 10
-    - name: 友链
+    - name: 鍙嬮摼
       identifier: friends
       weight: 20
-    - name: 项目
+    - name: 椤圭洰
       identifier: personal
       weight: 30
-    - name: 全部文章
+    - name: 鍏ㄩ儴鏂囩珷
       pageRef: /archives
       parent: library
       weight: 10
       params:
         icon: fas fa-folder-closed
-    - name: 全部分类
+    - name: 鍏ㄩ儴鍒嗙被
       pageRef: /categories
       parent: library
       weight: 20
       params:
         icon: fas fa-clone
-    - name: 全部标签
+    - name: 鍏ㄩ儴鏍囩
       pageRef: /tags
       parent: library
       weight: 30
       params:
         icon: fas fa-tags
-    - name: 友情链接
+    - name: 鍙嬫儏閾炬帴
       pageRef: /links
       parent: friends
       weight: 10
       params:
         icon: fas fa-link
-    - name: 宝藏博主
+    - name: 瀹濊棌鍗氫富
       parent: friends
       weight: 20
       params:
         action: travelling
         icon: fas fa-gift
-    - name: 我的装备
+    - name: 鎴戠殑瑁呭
       pageRef: /equipment
       parent: personal
       weight: 10
       params:
         icon: fas fa-cogs
-    - name: 关于主题
+    - name: 鍏充簬涓婚
       pageRef: /about
       parent: personal
       weight: 20
@@ -79,35 +78,32 @@ params:
   author:
     name: puddingfisher
     email: puddingfisher@users.noreply.github.com
-  description: puddingfisher 的博客 — 记录、思考与创造
-  solitude:
+  description: puddingfisher 鐨勫崥瀹?鈥?璁板綍銆佹€濊€冧笌鍒涢€?  solitude:
     site:
       name:
         class: text
-        custom: puddingfisher 的博客
-    nav:
+        custom: puddingfisher 鐨勫崥瀹?    nav:
       group:
-        项目:
+        椤圭洰:
           - name: Solitude
             url: https://github.com/everfu/hugo-solitude
             icon: /img/logo.png
-          - name: 官方文档
+          - name: 瀹樻柟鏂囨。
             url: https://solitude.js.org/
             icon: /img/logo.png
     hometop:
       banner:
-        title: 用 Solitude<br>记录与创造
-        desc: Hugo 主题演示、配置指南与前端实践
+        title: 鐢?Solitude<br>璁板綍涓庡垱閫?        desc: Hugo 涓婚婕旂ず銆侀厤缃寚鍗椾笌鍓嶇瀹炶返
       recommendList:
-        - title: 开始使用 Solitude Hugo
+        - title: 寮€濮嬩娇鐢?Solitude Hugo
           url: /p/getting-started.html
           cover: /img/demo/cover-getting-started-v2.webp
-          label: 迁移指南
+          label: 杩佺Щ鎸囧崡
           color: "#3b82f6"
-        - title: 配置首页推荐与侧栏组合
+        - title: 配置首页推荐与侧栏组件
           url: /p/homepage-and-aside.html
           cover: /img/demo/cover-pagination-v2.webp
-          label: 配置指南
+          label: 閰嶇疆鎸囧崡
           color: "#16a34a"
     aside:
       home:
@@ -122,10 +118,8 @@ params:
       my_card:
         author:
           img: https://github.com/everfu.png
-          emoji: "😊"
-        description: 简洁、优雅、功能丰富的 Hugo 主题。
-        content: 这里集中展示页面能力、配置方式与真实使用示例。
-        witty_words: [让内容自然成为主角, 从一个配置开始, 保持克制与表达]
+          emoji: "馃槉"
+        description: 绠€娲併€佷紭闆呫€佸姛鑳戒赴瀵岀殑 Hugo 涓婚銆?        content: 杩欓噷闆嗕腑灞曠ず椤甸潰鑳藉姏銆侀厤缃柟寮忎笌鐪熷疄浣跨敤绀轰緥銆?        witty_words: [璁╁唴瀹硅嚜鐒舵垚涓轰富瑙? 浠庝竴涓厤缃紑濮? 淇濇寔鍏嬪埗涓庤〃杈綸
         information:
           - name: GitHub
             url: https://github.com/everfu/hugo-solitude
@@ -158,29 +152,29 @@ params:
             url: https://github.com/everfu/hugo-solitude
             icon: fab fa-github
         right:
-          - name: 订阅
+          - name: 璁㈤槄
             url: /index.xml
             icon: fas fa-rss
       group:
-        探索:
-          - name: 文章
+        鎺㈢储:
+          - name: 鏂囩珷
             url: /archives/
-          - name: 分类
+          - name: 鍒嗙被
             url: /categories/
-          - name: 标签
+          - name: 鏍囩
             url: /tags/
-        项目:
-          - name: 官方文档
+        椤圭洰:
+          - name: 瀹樻柟鏂囨。
             url: https://solitude.js.org/
           - name: GitHub
             url: https://github.com/everfu/hugo-solitude
-        关于:
-          - name: 友链
+        鍏充簬:
+          - name: 鍙嬮摼
             url: /links/
-          - name: 关于主题
+          - name: 鍏充簬涓婚
             url: /about/
       links:
-        - name: 订阅
+        - name: 璁㈤槄
           url: /index.xml
     comment:
       use: valine
@@ -260,18 +254,18 @@ params:
           action: openSearch
         # AI is intentionally site-defined. Register this action with
         # Solitude.registerShortcutAction("openAi", handler), or use url: ai/.
-        # - name: 打开AI智能对话
+        # - name: 鎵撳紑AI鏅鸿兘瀵硅瘽
         #   modifier: shift
         #   key: C
         #   action: openAi
         - modifier: shift
           key: R
           action: randomPost
-        - name: 返回首页
+        - name: 杩斿洖棣栭〉
           modifier: shift
           key: H
           url: ./
-        - name: 友链页面
+        - name: 鍙嬮摼椤甸潰
           modifier: shift
           key: L
           url: links/
@@ -292,3 +286,5 @@ params:
       local:
         preload: true
         CDN: /search.xml
+
+
